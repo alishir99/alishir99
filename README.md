@@ -13,7 +13,7 @@
 
 - **Experience.** Software engineer, most recently at **Volvo Group Trucks Technology**: automation tools in Python, and a master's thesis in machine learning.
 - **Learning.** Cloud: Azure now, AWS next.
-- **Latest project.** [ADAS-AEB](https://github.com/alishir99/ADAS-AEB), Automatic Emergency Braking in C++17: collision warning and braking logic, built test-first with GoogleTest and CI. In progress.
+- **Latest project.** [LocalPilot](https://github.com/alishir99/LocalPilot), a private AI assistant that runs entirely on my PC: answers from my files with sources (RAG), splits hard questions across parallel agents checked by an AI judge, and browses the web, asking before any risky step. Python, LangGraph, MCP, Ollama. Every design choice is measured in the README.
 - **Projects.** All of them are on my [portfolio](https://alishir99.github.io) and pinned below.
 - **Open to** software engineering roles in Sweden.
 
